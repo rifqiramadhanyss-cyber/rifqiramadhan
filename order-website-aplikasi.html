@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b18">
+<title>Order Website & Aplikasi</title>
+<style>
+:root{--bg:#090b18;--panel:#12162a;--panel2:#171d36;--line:#293252;--text:#f5f7ff;--muted:#aab2d0;--purple:#8b5cf6;--blue:#3b82f6;--cyan:#67e8f9}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#28205a 0,transparent 32%),radial-gradient(circle at 0% 45%,#102b58 0,transparent 30%),var(--bg);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;color:var(--text);line-height:1.55}
+.wrap{width:min(1060px,92%);margin:auto}.top{padding:24px 0;display:flex;justify-content:space-between;align-items:center}.brand{font-weight:900;letter-spacing:.5px}.brand span{color:#a78bfa}.pill{border:1px solid #51417d;background:#211a3d;color:#d8ccff;border-radius:30px;padding:7px 13px;font-size:12px}
+.hero{padding:42px 0 30px;display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}.eyebrow{color:#c4b5fd;font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.03;margin:13px 0}.gradient{background:linear-gradient(90deg,#fff,#bda8ff,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:600px}.hero-card{background:linear-gradient(145deg,#1c2450,#17132f);border:1px solid #454078;border-radius:24px;padding:24px;box-shadow:0 20px 60px #0005}.hero-card .big{font-size:34px;font-weight:900}.hero-card small{color:var(--muted)}.price-row{display:flex;justify-content:space-between;border-top:1px solid #ffffff20;padding:12px 0}.price-row b{color:#fde68a}
+section{padding:22px 0}.section-title{font-size:24px;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 20px}.formbox{background:#101428ed;border:1px solid var(--line);border-radius:24px;padding:clamp(18px,4vw,32px);box-shadow:0 20px 60px #0004}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.full{grid-column:1/-1}label{font-size:13px;font-weight:750;color:#e4e8ff}input,select,textarea{width:100%;background:#0b1022;border:1px solid #303a60;border-radius:12px;color:white;padding:13px 14px;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:#9b83ff;box-shadow:0 0 0 3px #8b5cf626}textarea{min-height:105px;resize:vertical}select option{background:#11162a}.checks{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.check{display:flex;gap:9px;align-items:flex-start;background:#0b1022;border:1px solid #303a60;border-radius:11px;padding:10px;font-size:13px;color:#dce2ff}.check input{width:auto;margin-top:4px;accent-color:#8b5cf6}.hint{font-size:12px;color:var(--muted)}.btn{border:0;border-radius:13px;background:linear-gradient(100deg,#7c3aed,#2563eb);color:white;padding:15px 22px;font-weight:850;font-size:15px;cursor:pointer;width:100%;box-shadow:0 10px 30px #4f46e555}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}.notice{background:#171d36;border:1px solid #343e65;border-radius:13px;padding:13px;color:#cbd5f5;font-size:12px;margin:16px 0}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{background:#12172c;border:1px solid var(--line);padding:15px;border-radius:15px}.step b{display:block;color:#c4b5fd;margin-bottom:5px}.step span{font-size:12px;color:var(--muted)}footer{text-align:center;padding:30px 0 45px;color:#8791b2;font-size:12px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:20px}.grid{grid-template-columns:1fr}.full{grid-column:auto}.steps{grid-template-columns:repeat(2,1fr)}.checks{grid-template-columns:1fr}.top{gap:10px}.pill{font-size:10px}}
+</style>
+</head>
+<body>
+<header class="wrap top"><div class="brand">PIXEL<span>CRAFT</span> <span style="color:#aab2d0;font-weight:500">/ DIGITAL SERVICE</span></div><div class="pill">OPEN ORDER • WEBSITE & APK</div></header>
+<main class="wrap">
+<div class="hero">
+  <div><div class="eyebrow">Your idea, our development</div><h1>Wujudkan ide digitalmu jadi <span class="gradient">kenyataan.</span></h1><p>Pesan website atau aplikasi sesuai kebutuhanmu. Isi formulir di bawah, ceritakan konsep project, lalu kirim detail order langsung melalui WhatsApp.</p></div>
+  <div class="hero-card"><div class="eyebrow">Harga mulai dari</div><div class="big">Rp100 ribuan</div><small>Estimasi awal, harga akhir mengikuti fitur dan tingkat kesulitan.</small><div style="margin-top:17px"><div class="price-row"><span>Website</span><b>Mulai Rp100K</b></div><div class="price-row"><span>Aplikasi</span><b>Mulai Rp300K</b></div></div></div>
+</div>
+<section><h2 class="section-title">Formulir pemesanan</h2><p class="sub">Lengkapi informasi berikut agar kami bisa memahami kebutuhan project kamu.</p>
+<div class="formbox">
+<form id="orderForm">
+<div class="grid">
+<div class="field"><label for="nama">Nama pemesan *</label><input id="nama" required placeholder="Nama kamu"></div>
+<div class="field"><label for="kontak">Nomor WhatsApp kamu *</label><input id="kontak" required inputmode="tel" placeholder="Contoh: 081234567890"></div>
+<div class="field"><label for="jenis">Jenis pesanan *</label><select id="jenis" required><option value="">Pilih jenis project</option><option>Website</option><option>Aplikasi Web</option><option>Aplikasi Android (APK)</option><option>Website + Aplikasi</option></select></div>
+<div class="field"><label for="namaProject">Nama project / usaha *</label><input id="namaProject" required placeholder="Contoh: Toko Online Saya"></div>
+<div class="field full"><label>Fitur yang dibutuhkan</label><div class="checks">
+<label class="check"><input type="checkbox" name="fitur" value="Login / Register"> Login / Register</label>
+<label class="check"><input type="checkbox" name="fitur" value="Dashboard Admin"> Dashboard Admin</label>
+<label class="check"><input type="checkbox" name="fitur" value="Database"> Database</label>
+<label class="check"><input type="checkbox" name="fitur" value="Kelola produk / data (CRUD)"> Kelola produk / data</label>
+<label class="check"><input type="checkbox" name="fitur" value="Keranjang dan pemesanan"> Keranjang & pemesanan</label>
+<label class="check"><input type="checkbox" name="fitur" value="Pembayaran online"> Pembayaran online</label>
+<label class="check"><input type="checkbox" name="fitur" value="Notifikasi WhatsApp"> Notifikasi WhatsApp</label>
+<label class="check"><input type="checkbox" name="fitur" value="Fitur lainnya (dijelaskan di deskripsi)"> Fitur lainnya</label>
+</div></div>
+<div class="field full"><label for="deskripsi">Ceritakan website/aplikasi yang kamu inginkan *</label><textarea id="deskripsi" required placeholder="Contoh: Saya ingin website toko online dengan katalog produk, keranjang, checkout, dan dashboard admin."></textarea></div>
+<div class="field"><label for="budget">Budget yang disiapkan</label><select id="budget"><option>Belum ditentukan, minta estimasi</option><option>Di bawah Rp300.000</option><option>Rp300.000 – Rp500.000</option><option>Rp500.000 – Rp1.000.000</option><option>Rp1.000.000 – Rp2.000.000</option><option>Di atas Rp2.000.000</option></select></div>
+<div class="field"><label for="deadline">Target pengerjaan</label><select id="deadline"><option>Fleksibel / diskusikan</option><option>3–7 hari</option><option>1–2 minggu</option><option>2–4 minggu</option><option>Lebih dari 1 bulan</option></select></div>
+<div class="field full"><label for="referensi">Link referensi desain (opsional)</label><input id="referensi" type="url" placeholder="https://..."></div>
+<div class="field full"><label for="catatan">Catatan tambahan (opsional)</label><textarea id="catatan" style="min-height:75px" placeholder="Warna, contoh website, atau kebutuhan lainnya..."></textarea></div>
+<div class="field full"><button class="btn" type="submit">Kirim detail order melalui WhatsApp ↗</button><div class="hint">Setelah tombol ditekan, WhatsApp akan terbuka dengan ringkasan pesanan. Periksa kembali lalu tekan Kirim.</div></div>
+</div>
+</form>
+<div class="notice">ℹ️ Pengiriman formulir belum berarti order langsung disetujui. Kami akan memeriksa kebutuhan, mengirim estimasi harga dan waktu pengerjaan, lalu mulai setelah ada kesepakatan.</div>
+</div></section>
+<section><h2 class="section-title">Bagaimana proses order?</h2><p class="sub">Alur pemesanan yang sederhana dan jelas.</p><div class="steps">
+<div class="step"><b>01 • Isi form</b><span>Ceritakan kebutuhan dan fitur project.</span></div><div class="step"><b>02 • Konsultasi</b><span>Diskusikan detail, harga, dan waktu.</span></div><div class="step"><b>03 • Pengerjaan</b><span>Project dikerjakan sesuai kesepakatan.</span></div><div class="step"><b>04 • Serah terima</b><span>Demo, revisi sesuai kesepakatan, lalu serah terima.</span></div>
+</div></section>
+</main>
+<footer>© <span id="year"></span> PixelCraft Digital Service • Website & Application Development</footer>
+<script>
+const ADMIN_WHATSAPP = "6282175664743"; // Ganti dengan nomor WhatsApp kamu, format 62 tanpa + atau spasi.
+document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("orderForm").addEventListener("submit", function(e){
+ e.preventDefault();
+ const val = id => document.getElementById(id).value.trim();
+ const features = [...document.querySelectorAll('input[name="fitur"]:checked')].map(x=>x.value);
+ const lines = [
+  "*ORDER JASA WEBSITE / APLIKASI*","",
+  "*DATA PEMESAN*","Nama: "+val("nama"),"WhatsApp: "+val("kontak"),"",
+  "*DETAIL PROJECT*","Jenis: "+val("jenis"),"Nama project: "+val("namaProject"),
+  "Fitur: "+(features.length?features.join(", "):"Belum ditentukan"),"",
+  "*DESKRIPSI KEBUTUHAN*",
+  val("deskripsi"),"",
+  "*ANGGARAN & WAKTU*","Budget: "+val("budget"),"Target: "+val("deadline"),
+  "Referensi: "+(val("referensi")||"-"),"Catatan: "+(val("catatan")||"-"),"",
+  "Mohon info estimasi harga dan waktu pengerjaannya. Terima kasih."
+ ];
+ const phone = ADMIN_WHATSAPP.replace(/\D/g,"");
+ if(phone.length < 10 || phone.includes("xxxxxxxxxx")){
+  alert("Website belum dikonfigurasi. Pemilik jasa perlu mengganti ADMIN_WHATSAPP di bagian script dengan nomor WhatsApp aktif format 62.");
+  return;
+ }
+ window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(lines.join("\n")),"_blank");
+});
+</script>
+</body>
+</html>
